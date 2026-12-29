@@ -132,6 +132,30 @@ npm test
 
 ***
 
+## 5. Preguntas Frecuentes (FAQ Legal y Técnico en España)
+
+### 1. ¿Por qué la LSSI-CE (Art. 22.2) y la AEPD exigen estado inicial `denied` antes de GTM?
+
+La LSSI-CE y la Guía sobre el uso de las cookies de la AEPD prohíben instalar cookies no técnicas (incluidas analítica y publicidad) antes del consentimiento previo e informado. Declarar `denied` antes de cargar GTM evita cualquier escritura o envío prematuro.
+
+### 2. ¿Basta el runtime técnico para cumplir con la Guía de Cookies de la AEPD?
+
+El runtime garantiza el bloqueo técnico y la sincronización con GTM, pero su banner CMP también debe incluir un botón de "Rechazar todo" en primera capa al mismo nivel visual que "Aceptar todo", sin aceptar la opción de "seguir navegando".
+
+### 3. ¿Cómo se bloquean píxeles de Meta, TikTok o Hotjar que no leen Consent Mode v2?
+
+Etiquételos con `type="text/plain" data-tavardt-consent="marketing"` (o `"analytics"`). Solo se ejecutarán cuando el usuario pulse aceptar y se invoque `window.tavardtUpdateConsent(...)`.
+
+### 4. ¿Cómo se implementa la revocación del consentimiento exigida por el RGPD y la LOPDGDD?
+
+Conecte su enlace permanente de configuración de cookies a `window.tavardtResetConsent()`, que elimina la preferencia guardada en `localStorage` y restablece todos los parámetros no esenciales a `denied`.
+
+### 5. ¿Cómo auditar un sitio español antes de pasar a producción?
+
+Ejecute `npx @tavardt-es/consent-mode-v2-framework https://su-sitio.es --strict` o integre la GitHub Action en sus Pull Requests para detectar etiquetas mal ordenadas o píxeles expuestos.
+
+***
+
 ## Enlaces Útiles
 
 * **Validador Web Gratuito (Navegador):** https://tools.tavardt.com/es/validador-consent-mode-v2-rgpd/
