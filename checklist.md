@@ -1,7 +1,7 @@
 # Checklist Técnico RGPD, LOPDGDD, LSSI-CE y AEPD
 
 **Marco Regulatorio:** RGPD (UE) 2016/679, LOPDGDD (Ley Orgánica 3/2018), LSSI-CE (Ley 34/2002, Art. 22.2) y Guía sobre el uso de las cookies de la AEPD  
-**Mantenido por:** [TAVARDT España](https://ag.tavardt.com/es/)
+**Mantenido por:** [TAVARDT](https://ag.tavardt.com/es/)
 
 ---
 
@@ -19,10 +19,10 @@
 Valide la implementación utilizando la suite de diagnósticos de TAVARDT:
 
 * [Consent Mode v2 & RGPD, LOPDGDD & LSSI-CE Validator](https://tools.tavardt.com/es/validador-consent-mode-v2-rgpd/)
-* [TAVARDT España Diagnostic Portal](https://tools.tavardt.com/es/)
+* [TAVARDT Diagnostic Portal](https://tools.tavardt.com/es/)
 
 ---
 
 ## Consultoría Especializada
 
-Para auditoría RGPD/LSSI-CE y gobernanza de etiquetas en España, contacte con **[TAVARDT España](https://ag.tavardt.com/es/contacto/)**.
+Para auditoría RGPD/LSSI-CE y gobernanza de etiquetas en España, contacte con **[TAVARDT](https://ag.tavardt.com/es/contacto/)**.

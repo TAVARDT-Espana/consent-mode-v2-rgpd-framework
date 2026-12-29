@@ -11,7 +11,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-RGPD (UE) 2016/679, LOPDGDD (Ley Orgánica 3/2018), LSSI-CE (Ley 34/2002, Art. 22.2) y Guía sobre el uso de las cookies de la AEPD — zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
+RGPD (UE) 2016/679, LOPDGDD (Ley Orgánica 3/2018), LSSI-CE (Ley 34/2002, Art. 22.2) y Guía sobre el uso de las cookies de la AEPD: zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
 
 ***
 
@@ -27,7 +27,7 @@ npx @tavardt-es/consent-mode-v2-framework https://ag.tavardt.com/es/
 
 ```text
 ==============================================================
-  TAVARDT España — Auditor Consent Mode v2 & RGPD, LOPDGDD & LSSI-CE
+  TAVARDT: Auditor Consent Mode v2 & RGPD, LOPDGDD & LSSI-CE
 ==============================================================
   Objetivo:  https://ag.tavardt.com/es/
   Puntuación:   [####################] 100/100 (Nota A+)

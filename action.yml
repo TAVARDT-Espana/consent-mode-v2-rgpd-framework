@@ -1,6 +1,6 @@
-name: 'TAVARDT España — Consent Mode v2 & RGPD, LOPDGDD & LSSI-CE Auditor'
+name: 'TAVARDT: Consent Mode v2 & RGPD, LOPDGDD & LSSI-CE Auditor'
 description: 'Audits URLs or HTML files for Google Consent Mode v2, pre-consent pixel blocking, and RGPD, LOPDGDD & LSSI-CE compliance.'
-author: 'TAVARDT España'
+author: 'TAVARDT'
 branding:
   icon: 'shield'
   color: 'blue'

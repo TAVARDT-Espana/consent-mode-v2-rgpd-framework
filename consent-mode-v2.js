@@ -1,9 +1,3 @@
-/**
- * Consent Mode v2 & RGPD, LOPDGDD & LSSI-CE Framework | TAVARDT España
- * Technical Standard: RGPD (UE) 2016/679, LOPDGDD (Ley Orgánica 3/2018), LSSI-CE (Ley 34/2002, Art. 22.2) y Guía sobre el uso de las cookies de la AEPD
- * Engineered by TAVARDT (https://ag.tavardt.com/es/)
- */
-
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) {
     module.exports = factory(root);
