@@ -18,8 +18,8 @@
 
 Valide la implementación utilizando la suite de diagnósticos de TAVARDT:
 
-* [Consent Mode v2 & RGPD, LOPDGDD & LSSI-CE Validator](https://tools.tavardt.com/es/validador-consent-mode-v2-rgpd/)
-* [TAVARDT Diagnostic Portal](https://tools.tavardt.com/es/)
+* [Validador Consent Mode v2 & RGPD, LOPDGDD & LSSI-CE](https://tools.tavardt.com/es/validador-consent-mode-v2-rgpd/)
+* [TAVARDT Portal de Diagnósticos](https://tools.tavardt.com/es/)
 
 ---
 

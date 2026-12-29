@@ -7,11 +7,16 @@
 # Framework Consent Mode v2 & RGPD, LOPDGDD & LSSI-CE (`@tavardt-es/consent-mode-v2-framework`)
 
 [![CI](https://github.com/TAVARDT-Espana/consent-mode-v2-rgpd-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/TAVARDT-Espana/consent-mode-v2-rgpd-framework/actions/workflows/ci.yml)
-[![TAVARDT Web Validator](https://img.shields.io/badge/TAVARDT-Web%20Validator-1e00ff.svg)](https://tools.tavardt.com/es/validador-consent-mode-v2-rgpd/)
+[![TAVARDT Validador Web](https://img.shields.io/badge/TAVARDT-Validador%20Web-1e00ff.svg)](https://tools.tavardt.com/es/validador-consent-mode-v2-rgpd/)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-RGPD (UE) 2016/679, LOPDGDD (Ley Orgánica 3/2018), LSSI-CE (Ley 34/2002, Art. 22.2) y Guía sobre el uso de las cookies de la AEPD: zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
+RGPD (UE) 2016/679, LOPDGDD (Ley Orgánica 3/2018), LSSI-CE (Ley 34/2002, Art. 22.2) y Guía sobre el uso de las cookies de la AEPD: runtime en JavaScript sin dependencias + **Auditor CLI vía `npx`** + **GitHub Action**.
+
+## Requisitos Legales Locales
+
+" + "
+".join(f"* {it}" for it in r['checklist_items']) + "
 
 ***
 
@@ -87,7 +92,7 @@ Los píxeles sin soporte nativo de Consent Mode deben usar `type="text/plain"` y
 
 ```html
 <script type="text/plain" data-tavardt-consent="marketing">
-  fbq('init', 'YOUR_PIXEL_ID');
+  fbq('init', 'TU_PIXEL_ID');
   fbq('track', 'PageView');
 </script>
 ```
